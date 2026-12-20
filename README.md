@@ -3,7 +3,7 @@
   <a href="https://github.com/saurabh24thakur?tab=followers">
     <img src="https://img.shields.io/github/followers/saurabh24thakur?style=social" alt="GitHub followers" />
   </a>
-  <a href="https://my-portfolio-phi-seven-50.vercel.app/">
+  <a href="https://saurabh-singh.pages.dev/">
     <img src="https://img.shields.io/badge/Resume-View-555" alt="Resume View" />
   </a>
 </p>
@@ -31,7 +31,7 @@
 ## 🌐 Socials
 
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/mr_saurabh_420_k)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/saurabh-singh-476157374)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/saurabh2445)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:saurabh5532u@gmail.com)
 
 ---
@@ -64,9 +64,9 @@
 </p>
 
 
-### 📈 Activity Graph
+### 📈 Contribution Graph
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=saurabh24thakur&theme=react&area=true" width="100%" alt="GitHub Activity Graph" />
+  <img src="https://ghchart.rshah.org/saurabh24thakur" alt="GitHub Contributions" width="100%" />
 </p>
 
 <p align="center">
@@ -75,11 +75,19 @@
 
 ---
 
+## 🎮 DevTrack
+
+<p align="center">
+  <a href="https://devtrack.live/u/saurabh24thakur"><img src="https://devtrack.live/api/badge/rank?user=saurabh24thakur" alt="DevTrack rank" height="80" /></a>
+  <a href="https://devtrack.live/u/saurabh24thakur"><img src="https://devtrack.live/api/badge/streak-shield?user=saurabh24thakur" alt="DevTrack streak" height="80" /></a>
+  <a href="https://devtrack.live/u/saurabh24thakur"><img src="https://devtrack.live/api/badge/commits?user=saurabh24thakur" alt="DevTrack commits this month" height="80" /></a>
+</p>
+
+---
+
 ## 🏆 Achievements & Inspiration
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=saurabh24thakur&theme=radical&no-bg=true" alt="GitHub Trophies" />
-  <br /><br />
   <strong>✍️ Random Dev Quote</strong><br />
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote" />
 </p>
